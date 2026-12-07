@@ -15,13 +15,13 @@ btn.addEventListener("click", function () {
     inp.value = ""; // Clear the input field after adding the task
 });
 
-//ul.addEventListener("click", function (event) {
+ul.addEventListener("click", function (event) {
     if (event.target.nodeName === "BUTTON") {
         let listItem = event.target.parentElement;
         listItem.remove();
         console.log("element deleted");
     }    
-//});
+});
 
 
 //let delBtns = document.querySelectorAll(".delete");
